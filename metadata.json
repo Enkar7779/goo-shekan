@@ -1,0 +1,6 @@
+{
+  "name": "گوی‌شکن",
+  "description": "بازی فیزیکی ۱۰۰ مرحله‌ای شکستن گوی‌های حلقه‌ای با موتور فیزیک بومی، گرافیک OpenGL ES و صدها توپ هم‌زمان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
